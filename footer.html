@@ -1,425 +1,46 @@
 <footer class="site-footer">
-
 <style>
-
-.site-footer{
-
-padding:24px 18px 20px;
-
-text-align:center;
-
-background:
-
-radial-gradient(
-circle at top,
-rgba(255,156,61,.12),
-transparent 30%
-),
-
-linear-gradient(
-180deg,
-#17110f,
-#090909
-);
-
-border-top:
-1px solid rgba(
-232,
-182,
-106,
-.12
-);
-
-color:#f4efe8;
-
-}
-
-.footer-icon{
-
-font-size:2rem;
-
-color:#e8b66a;
-
-margin-bottom:6px;
-
-text-shadow:
-0 0 20px rgba(
-232,
-182,
-106,
-.35
-);
-
-}
-
-.footer-title{
-
-font-family:
-"Cinzel",
-serif;
-
-font-size:
-clamp(
-2rem,
-5vw,
-3rem
-);
-
-color:#e8b66a;
-
-margin-bottom:6px;
-
-}
-
-.footer-subtitle{
-
-font-family:
-"Cormorant Garamond",
-serif;
-
-font-size:1.05rem;
-
-color:#d8ab63;
-
-margin-bottom:14px;
-
-}
-
-.footer-description{
-
-max-width:850px;
-
-margin:auto;
-
-font-size:1.05rem;
-
-line-height:1.55;
-
-color:#d2c7bb;
-
-margin-bottom:9px;
-
-}
-
-.footer-links{
-
-display:flex;
-
-justify-content:center;
-
-gap:10px;
-
-flex-wrap:wrap;
-
-margin-bottom:16px;
-
-}
-
-.footer-links a{
-
-text-decoration:none;
-
-padding:9px 20px;
-
-border-radius:999px;
-
-color:#f4efe8;
-
-font-family:
-"Cinzel",
-serif;
-
-background:
-rgba(
-255,
-255,
-255,
-.04
-);
-
-border:
-1px solid rgba(
-232,
-182,
-106,
-.15
-);
-
-transition:.4s;
-
-}
-
-.footer-links a:hover{
-
-transform:
-translateY(-4px);
-
-box-shadow:
-0 0 25px rgba(
-232,
-182,
-106,
-.25
-);
-
-}
-
-.footer-verse{
-
-font-style:italic;
-
-font-size:1.1rem;
-
-color:#e8b66a;
-
-margin-bottom:6px;
-
-}
-
-.footer-ref{
-
-color:#d2c7bb;
-
-margin-bottom:14px;
-
-}
-
-.footer-copy{
-
-font-size:1rem;
-
-color:#8e8378;
-
-}
-
-.footer-divider{
-
-border:none;
-
-height:1px;
-
-background:rgba(232,182,106,.15);
-
-max-width:240px;
-
-margin:22px auto;
-
-}
-
-.support-title{
-
-font-family:"Cinzel",serif;
-
-color:#e8b66a;
-
-font-size:1.2rem;
-
-margin-bottom:9px;
-
-}
-
-.support-text{
-
-max-width:850px;
-
-margin:0 auto 9px auto;
-
-line-height:1.5;
-
-color:#d2c7bb;
-
-}
-
-.donation-buttons{
-
-display:flex;
-
-justify-content:center;
-
-gap:10px;
-
-flex-wrap:wrap;
-
-margin:14px 0;
-
-}
-
-.donate-btn{
-
-display:inline-block;
-
-padding:9px 18px;
-
-border-radius:999px;
-
-background:#e8b66a;
-
-color:#17110f;
-
-text-decoration:none;
-
-font-family:"Cinzel",serif;
-
-border:none;
-
-transition:.4s;
-
-}
-
-.donate-btn:hover{
-
-transform:translateY(-4px);
-
-box-shadow:0 0 25px rgba(232,182,106,.25);
-
-}
-
-@media(max-width:768px){
-
-.footer-links{
-
-flex-direction:column;
-
-align-items:center;
-
-}
-
-}
-
+.site-footer{background:#151412;color:#e9e2d7;border-top:3px solid #b98b43;padding:38px max(4vw,24px) 18px;font-family:Arial,sans-serif}
+.footer-grid{max-width:1360px;margin:auto;display:grid;grid-template-columns:1.35fr .8fr 1.35fr;gap:48px;align-items:start}
+.footer-brand h2{font-family:Georgia,serif;font-size:2rem;line-height:1.15;color:#f4eee5;margin:0 0 14px}
+.footer-subtitle{font-family:Georgia,serif;font-size:1.05rem;line-height:1.6;color:#d9cbb7;margin:0 0 14px}
+.footer-kicker,.footer-heading{font-size:.76rem;letter-spacing:2px;text-transform:uppercase;color:#d9b46e;font-weight:700;margin:0 0 18px}
+.footer-brand .footer-verse{font-family:Georgia,serif;font-style:italic;color:#d9b46e;font-size:1.05rem;margin:16px 0 5px}
+.footer-brand .footer-ref{color:#b9b1a6;font-size:.88rem}
+.footer-nav{display:flex;flex-direction:column;gap:11px}
+.footer-nav a{color:#e9e2d7;text-decoration:none;font-size:.94rem}
+.footer-nav a:hover{color:#e0b86c}
+.footer-support p{font-size:.9rem;line-height:1.55;color:#c9c1b6;margin:0 0 10px}
+.footer-donations{display:flex;gap:10px;flex-wrap:wrap;margin:16px 0}
+.footer-donations a{display:inline-block;background:#d8ad62;color:#171412;text-decoration:none;font-weight:700;font-size:.85rem;padding:9px 17px;border-radius:3px}
+.footer-bottom{max-width:1360px;margin:28px auto 0;padding-top:15px;border-top:1px solid rgba(217,180,110,.28);display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap;color:#a9a196;font-size:.78rem}
+@media(max-width:800px){.footer-grid{grid-template-columns:1fr 1fr;gap:30px}.footer-brand{grid-column:1/-1}.footer-support{grid-column:1/-1}}
+@media(max-width:520px){.site-footer{padding:30px 20px 16px}.footer-grid{grid-template-columns:1fr;gap:26px}.footer-brand,.footer-support{grid-column:auto}.footer-bottom{flex-direction:column}}
 </style>
-
-<div class="footer-icon">
-
-✦
-
+<div class="footer-grid">
+<section class="footer-brand">
+<h2>The Rise of a Holy Family</h2>
+<p class="footer-subtitle">A Revival Born from Rejection</p>
+<p class="footer-subtitle">A story of grace, belonging, healing, and revival rising where rejection once tried to speak the final word.</p>
+<p class="footer-kicker">Written by Bradley Hobbs</p>
+<p class="footer-verse">“Perfect love casteth out fear.”</p>
+<p class="footer-ref">1 John 4:18</p>
+</section>
+<section>
+<h3 class="footer-heading">Explore the Book</h3>
+<nav class="footer-nav">
+<a href="index.html">Home</a><a href="contents.html">Contents</a><a href="chapter1.html">Begin Reading</a><a href="about.html">About Author</a>
+</nav>
+</section>
+<section class="footer-support">
+<h3 class="footer-heading">Support My Writing</h3>
+<p>Every book, devotional, article, and study shared across these websites is freely available to read. Many hours of prayer, research, writing, editing, and website development go into creating and maintaining these resources.</p>
+<p>Readers who have been encouraged, blessed, or helped through these writings and would like to support future projects may donate using the options below.</p>
+<div class="footer-donations"><a href="https://cash.app/$brad1gabe" target="_blank" rel="noopener noreferrer">Cash App</a><a href="https://paypal.me/brad1god" target="_blank" rel="noopener noreferrer">PayPal</a></div>
+<p>Your support helps make future books, devotionals, studies, ministry resources, website projects, and new writing possible.</p>
+<p>Suggestions for future topics, future writing projects, and future ministry resources are always welcome.</p>
+<p>Thank you for visiting, reading, sharing these resources with others, and being part of this journey.</p>
+</section>
 </div>
-
-<div class="footer-title">
-
-The Rise of a Holy Family
-
-</div>
-
-<div class="footer-subtitle">
-
-A Revival Born from Rejection
-
-</div>
-
-<div class="footer-description">
-
-A story of grace, belonging, healing, and revival rising where rejection once tried to speak the final word.
-
-</div>
-
-<div class="footer-links">
-
-<a href="index.html">
-
-Home
-
-</a>
-
-<a href="contents.html">
-
-Contents
-
-</a>
-
-<a href="chapter1.html">
-
-Begin Reading
-
-</a>
-
-<a href="about.html">
-
-About Author
-
-</a>
-
-</div>
-
-<div class="footer-verse">
-
-"Perfect love casteth out fear."
-
-</div>
-
-<div class="footer-ref">
-
-1 John 4:18
-
-</div>
-
-<hr class="footer-divider">
-
-<h3 class="support-title">
-
-Support My Writing
-
-</h3>
-
-<p class="support-text">
-
-Every book, devotional, article, and study shared across these websites is freely available to read. Many hours of prayer, research, writing, editing, and website development go into creating and maintaining these resources.
-
-</p>
-
-<p class="support-text">
-
-Readers who have been encouraged, blessed, or helped through these writings and would like to support future projects may donate using the options below.
-
-</p>
-
-<div class="donation-buttons">
-
-<a
-href="https://cash.app/$brad1gabe"
-target="_blank"
-rel="noopener noreferrer"
-class="donate-btn">
-
-Cash App
-
-</a>
-
-<a
-href="https://paypal.me/brad1god"
-target="_blank"
-rel="noopener noreferrer"
-class="donate-btn">
-
-PayPal
-
-</a>
-
-</div>
-
-<p class="support-text">
-
-Your support helps make future books, devotionals, studies, ministry resources, website projects, and new writing possible.
-
-</p>
-
-<p class="support-text">
-
-Suggestions for future topics, future writing projects, and future ministry resources are always welcome.
-
-</p>
-
-<p class="support-text">
-
-Thank you for visiting, reading, sharing these resources with others, and being part of this journey.
-
-</p>
-
-<hr class="footer-divider">
-
-<div class="footer-copy">
-
-© 2026 Bradley Hobbs
-
-</div>
-
+<div class="footer-bottom"><span>© 2026 Bradley Hobbs. All rights reserved.</span><span>Thank you for reading and sharing.</span></div>
 </footer>
