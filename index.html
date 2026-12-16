@@ -52,24 +52,18 @@ overflow-x:hidden;
 /* navigation */
 
 nav{
-
-padding:22px 8%;
-
+width:100%;
+min-width:0;
+padding:18px clamp(18px,4vw,64px);
 display:flex;
-
 justify-content:space-between;
-
 align-items:center;
-
-background:
-rgba(0,0,0,.45);
-
+gap:24px;
+flex-wrap:wrap;
+background:rgba(0,0,0,.45);
 backdrop-filter:blur(12px);
-
 position:sticky;
-
 top:0;
-
 z-index:999;
 }
 
@@ -83,12 +77,11 @@ color:var(--gold);
 }
 
 nav ul{
-
 display:flex;
-
 list-style:none;
-
-gap:25px;
+gap:clamp(12px,2vw,25px);
+flex-wrap:wrap;
+justify-content:flex-end;
 }
 
 nav a{
@@ -130,41 +123,23 @@ box-shadow:
 
 
 .book-banner img{
-
 display:block;
-
 width:100%;
-
 height:auto;
-max-height:430px;
-
 max-width:100%;
-
 object-fit:contain;
-
 object-position:center;
-
 margin:auto;
 }
 
 
 .banner-overlay{
-
 position:absolute;
-
 left:0;
-
 right:0;
-
 bottom:0;
-
-padding:
-0
-8%
-40px;
-
+padding:0 clamp(18px,5vw,64px) 28px;
 display:flex;
-
 align-items:flex-end;
 }
 
@@ -259,29 +234,9 @@ margin-bottom:65px;
 
 
 @media(max-width:768px){
-
-nav{
-
-flex-direction:column;
-
-gap:15px;
-}
-
-nav ul{
-
-flex-wrap:wrap;
-
-justify-content:center;
-}
-
-.banner-overlay{
-
-padding:
-0
-6%
-25px;
-}
-
+nav{justify-content:center;text-align:center;gap:12px;}
+nav ul{justify-content:center;}
+.banner-overlay{padding:0 18px 18px;}
 }
 
 
