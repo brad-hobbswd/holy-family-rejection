@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Contact Bradley Hobbs, author of The Rise of a Holy Family. Send a message about the book, its themes, or writing and ministry inquiries.">
+<title>Contact | The Rise of a Holy Family</title>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700&family=Cormorant+Garamond:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+:root{--bg-main:#15110f;--bg-alt:#231914;--gold:#e8b66a;--fire:#ff9c3d;--text:#f4efe8;--text-soft:#d2c7bb}
+html{scroll-behavior:smooth}
+body{min-height:100vh;font-family:"Cormorant Garamond",Georgia,serif;background:radial-gradient(circle at top,rgba(255,156,61,.09),transparent 32%),linear-gradient(180deg,var(--bg-main),var(--bg-alt));color:var(--text);overflow-x:hidden}
+.contact-hero{text-align:center;padding:clamp(75px,10vw,125px) 7% 55px}
+.contact-kicker{display:inline-block;padding:10px 22px;margin-bottom:24px;border:1px solid rgba(232,182,106,.28);border-radius:999px;background:rgba(232,182,106,.07);color:var(--gold);font-family:Cinzel,serif;font-size:.75rem;letter-spacing:2.5px;text-transform:uppercase}
+.contact-hero h1{font-family:Cinzel,serif;color:var(--gold);font-size:clamp(2.5rem,7vw,4.5rem);line-height:1.2;margin-bottom:22px}
+.contact-hero p{max-width:760px;margin:auto;color:var(--text-soft);font-size:clamp(1.15rem,2.2vw,1.4rem);line-height:1.85}
+.contact-wrap{width:min(100% - 40px,980px);margin:0 auto 100px;display:grid;grid-template-columns:1.15fr .85fr;gap:28px;align-items:stretch}
+.contact-panel,.contact-note{padding:clamp(28px,5vw,48px);border:1px solid rgba(232,182,106,.14);border-radius:22px;background:linear-gradient(145deg,rgba(53,39,30,.8),rgba(29,22,18,.88));box-shadow:0 18px 45px rgba(0,0,0,.24)}
+.contact-panel h2,.contact-note h2{font-family:Cinzel,serif;color:var(--gold);font-size:1.45rem;margin-bottom:18px}
+.contact-panel p,.contact-note p{color:var(--text-soft);font-size:1.13rem;line-height:1.8;margin-bottom:22px}
+.email-link{display:inline-flex;align-items:center;justify-content:center;gap:10px;max-width:100%;padding:15px 24px;border-radius:999px;background:linear-gradient(90deg,var(--gold),var(--fire));color:#1a1410;text-decoration:none;font-family:Arial,sans-serif;font-weight:700;overflow-wrap:anywhere;transition:transform .25s,box-shadow .25s;box-shadow:0 10px 28px rgba(0,0,0,.25)}
+.email-link:hover{transform:translateY(-3px);box-shadow:0 14px 34px rgba(0,0,0,.35)}
+.contact-address{display:block;margin-top:17px;color:var(--gold);font-size:1.08rem;overflow-wrap:anywhere}
+.contact-note{display:flex;flex-direction:column;justify-content:center}
+.contact-note .quote{font-size:1.45rem;font-style:italic;color:var(--gold);line-height:1.7;margin:5px 0 18px}
+.contact-note .reference{font-family:Arial,sans-serif;font-size:.82rem;letter-spacing:1.5px;text-transform:uppercase;color:#b9aa98}
+.contact-bottom{text-align:center;padding:0 20px 70px;color:#a99d90;font-size:1rem}
+#footer{min-height:100px}
+@media(max-width:760px){.contact-wrap{grid-template-columns:1fr;margin-bottom:70px}.contact-hero{padding-bottom:40px}.contact-panel,.contact-note{border-radius:17px}}
+@media(max-width:420px){.contact-wrap{width:calc(100% - 28px)}.email-link{width:100%;font-size:.9rem;padding:14px 12px}}
+</style>
+</head>
+<body>
+<main>
+<section class="contact-hero">
+<div class="contact-kicker">Connect with the Author</div>
+<h1>Contact</h1>
+<p>Thank you for spending time with <em>The Rise of a Holy Family</em>. Questions, reflections, and thoughtful messages about the book are welcome. I would be glad to hear from you.</p>
+</section>
+<section class="contact-wrap" aria-label="Contact Bradley Hobbs">
+<div class="contact-panel">
+<h2>Send a Message</h2>
+<p>For book inquiries, reader responses, speaking requests, or general correspondence, please use the email address below. Your message will open in your preferred email application.</p>
+<a class="email-link" href="mailto:authors.page@icloud.com?subject=The%20Rise%20of%20a%20Holy%20Family%20%7C%20Reader%20Correspondence">Email Bradley Hobbs <span aria-hidden="true">↗</span></a>
+<span class="contact-address">authors.page@icloud.com</span>
+</div>
+<aside class="contact-note">
+<h2>A Note to Readers</h2>
+<p class="quote">“A story can begin with rejection and still rise toward grace, healing, and hope.”</p>
+<p>Thank you for reading, sharing your thoughts, and making room for meaningful conversations. Every sincere message is appreciated.</p>
+<span class="reference">Bradley Hobbs · Author</span>
+</aside>
+</section>
+<p class="contact-bottom">Thank you for being part of the conversation.</p>
+</main>
+<div id="footer"></div>
+<script>
+fetch("./footer.html").then(response=>{if(!response.ok)throw new Error("Footer unavailable");return response.text()}).then(data=>{document.getElementById("footer").innerHTML=data}).catch(()=>{document.getElementById("footer").innerHTML="<footer style='padding:35px 20px;text-align:center;color:#d2c7bb'>The Rise of a Holy Family · Bradley Hobbs</footer>"});
+</script>
+</body>
+</html>
